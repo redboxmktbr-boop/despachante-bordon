@@ -3126,3 +3126,21 @@ textarea.form-control {
     transition: none !important;
   }
 }
+
+.bordon-service-notice {
+  margin: 0 0 1rem;
+  padding: .75rem 1rem;
+  border-left: 3px solid currentColor;
+  color: #f1f5f9;
+  font-size: .875rem;
+  line-height: 1.55;
+}
+
+.bordon-service-notice strong {
+  display: block;
+}
+
+.bordon-service-notice-hero {
+  background: #eef2ff;
+  color: #1a2870;
+}
