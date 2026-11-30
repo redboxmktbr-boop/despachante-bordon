@@ -160,9 +160,8 @@
   }
 
   document.getElementById('cookie-accept')?.addEventListener('click', () => setChoice(true));
-  document.getElementById('cookie-reject')?.addEventListener('click', () => setChoice(false));
-  document.getElementById('cookie-settings')?.addEventListener('click', () => {
-    banner.classList.add('show');
-    document.getElementById('cookie-reject')?.focus();
+  document.getElementById('cookie-reject')?.addEventListener('click', () => {
+    setChoice(false);
+    document.getElementById('cookie-feedback').textContent = 'Medição desativada.';
   });
 })();

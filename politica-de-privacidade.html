@@ -145,10 +145,12 @@
           Coletamos apenas os dados fornecidos voluntariamente por você nos formulários de orçamento ou atendimento via WhatsApp (como nome, telefone, cidade, serviço desejado e placa do veículo). Essas informações são usadas exclusivamente para: elaborar orçamentos, prestar serviços de despachante veicular e responder às suas solicitações.
         </p>
 
-        <h2 style="margin-bottom: 12px;">3. Cookies e Mensuração de Campanhas (Google Ads e Meta Ads)</h2>
+        <h2 id="cookies" style="margin-bottom: 12px;">3. Cookies e Mensuração de Campanhas (Google Ads e Meta Ads)</h2>
         <p style="margin-bottom: 20px; color: var(--slate-600);">
-          Sua preferência sobre cookies é armazenada para respeitar a sua escolha. Com sua permissão, usamos ferramentas de análise e publicidade para medir visitas e cliques no WhatsApp. A última origem identificada pode ser armazenada por até 30 dias. Use o botão Preferências de cookies para alterar sua escolha e apagar a atribuição armazenada ao recusar.
+          Sua preferência sobre cookies é armazenada para respeitar a sua escolha. Com sua permissão, usamos ferramentas de análise e publicidade para medir visitas e cliques no WhatsApp. A última origem identificada pode ser armazenada por até 30 dias. Você pode recusar a medição ou retirar o consentimento a qualquer momento. Essa ação também apaga a atribuição armazenada.
         </p>
+          <button id="cookie-reject" type="button" class="btn btn-sm">Desativar medição</button>
+          <p id="cookie-feedback" role="status"></p>
 
         <h2 style="margin-bottom: 12px;">4. Compartilhamento e Segurança</h2>
         <p style="margin-bottom: 20px; color: var(--slate-600);">
@@ -234,7 +236,6 @@
         </div>
       </div>
     </div>
-    <div class="container"><button id="cookie-settings" type="button" class="btn btn-sm">Preferências de cookies</button></div>
   </footer>
 
   <!-- Botão Flutuante WhatsApp Pulsante (Somente Ícone) -->
@@ -249,10 +250,9 @@
 
   <!-- Banner LGPD -->
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Aviso de Privacidade e Cookies">
-    <p>Com sua permissão, usamos cookies para medir visitas e cliques de campanhas. Você pode recusar e mudar sua escolha a qualquer momento. <a href="/politica-de-privacidade">Política de Privacidade</a>.</p>
+    <p>Com sua permissão, usamos cookies para medir visitas e cliques de campanhas. Você pode retirar seu consentimento na <a href="/politica-de-privacidade#cookies">Política de Privacidade</a>.</p>
     <div class="cookie-actions">
-      <button id="cookie-accept" type="button" class="btn btn-red btn-sm">Aceitar medição</button>
-      <button id="cookie-reject" type="button" class="btn btn-sm">Recusar medição</button>
+      <button id="cookie-accept" type="button" class="btn btn-red btn-sm">Aceitar</button>
     </div>
   </div>
 
