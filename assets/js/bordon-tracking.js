@@ -47,6 +47,7 @@
       utm_term: null
     }
   };
+  const containerId = document.currentScript?.dataset.gtmId;
   let attribution = current;
   let measurement = false;
   const links = document.querySelectorAll('a[data-whatsapp]');
@@ -65,13 +66,12 @@
   gtag('consent', 'default', consentState(false));
 
   function loadTagManager() {
-    const container = document.querySelector('meta[name="bordon-gtm-id"]')?.content;
-    if (!container || !/^GTM-[A-Z0-9]+$/.test(container) ||
+    if (!containerId || !/^GTM-[A-Z0-9]+$/.test(containerId) ||
         document.querySelector('script[src*="googletagmanager.com/gtm.js"]')) return;
     window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
     const script = document.createElement('script');
     script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + container;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + containerId;
     document.head.appendChild(script);
   }
 
@@ -146,13 +146,17 @@
   if (savedChoice !== 'granted' && savedChoice !== 'denied') banner.classList.add('show');
 
   function setChoice(granted) {
+    const wasGranted = measurement;
+    let saved = false;
     try {
       localStorage.setItem(consentKey, granted ? 'granted' : 'denied');
+      saved = true;
     } catch {
       // A escolha ainda pode ser aplicada na página atual.
     }
     window.bordonSetAttributionConsent(granted);
     banner.classList.remove('show');
+    if (wasGranted && !granted && saved) location.reload();
   }
 
   document.getElementById('cookie-accept')?.addEventListener('click', () => setChoice(true));
