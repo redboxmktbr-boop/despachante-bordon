@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="title-veic desc-veic">
-  <title id="title-veic">Serviços Automotivos e Liberação de Veículos — Despachante Bordon</title>
-  <desc id="desc-veic">Ilustração moderna de carro sedan com checklist de serviços do Despachante Bordon em Sumaré e Nova Odessa.</desc>
+  <title id="title-veic">Assessoria Documental Veicular — Despachante Bordon</title>
+  <desc id="desc-veic">Ilustração moderna de assessoria documental do Despachante Bordon em Sumaré e Nova Odessa.</desc>
   <defs>
     <linearGradient id="bgV" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F8FAFC"/>
@@ -28,17 +28,17 @@
   <!-- Card Checklist de Serviços acima -->
   <g transform="translate(52, 46)" filter="url(#shV)">
     <rect width="340" height="190" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
-    <rect x="20" y="20" width="136" height="26" rx="13" fill="#FEF2F2"/>
-    <text x="88" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#C91D24">AGILIDADE GARANTIDA</text>
-    <text x="20" y="72" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#0B1238">Leque Completo de Serviços</text>
+    <rect x="20" y="20" width="144" height="26" rx="13" fill="#FEF2F2"/>
+    <text x="92" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#C91D24">ESCRITÓRIO PRIVADO</text>
+    <text x="20" y="72" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#0B1238">Assessoria Documental</text>
 
     <g transform="translate(20, 92)" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">
       <circle cx="8" cy="6" r="6" fill="#16A34A"/>
-      <text x="24" y="10">Liberação de Veículos Presos</text>
+      <text x="24" y="10">Conferência de Documentos</text>
       <circle cx="8" cy="34" r="6" fill="#16A34A"/>
-      <text x="24" y="38">Transferência &amp; 1º Emplacamento</text>
+      <text x="24" y="38">Protocolo e Acompanhamento</text>
       <circle cx="8" cy="62" r="6" fill="#16A34A"/>
-      <text x="24" y="66">Remarcação, Sinistro &amp; Dívida Ativa</text>
+      <text x="24" y="66">Atendimento PF e Empresas</text>
     </g>
   </g>
 
@@ -47,10 +47,10 @@
     <rect width="286" height="128" rx="18" fill="#1A2870"/>
     <circle cx="42" cy="46" r="18" fill="#16A34A"/>
     <path d="M35 46 L40 51 L50 40" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="74" y="42" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Sem Filas no Detran</text>
-    <text x="74" y="62" font-family="Arial, sans-serif" font-size="12" fill="#CBD5E1">Resolva tudo pelo WhatsApp</text>
+    <text x="74" y="42" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">CRDD-SP nº 004654-1</text>
+    <text x="74" y="62" font-family="Arial, sans-serif" font-size="12" fill="#CBD5E1">Presencial e pelo WhatsApp</text>
     <rect x="24" y="84" width="238" height="28" rx="8" fill="rgba(255,255,255,0.12)"/>
-    <text x="143" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FCA5A5">Sumaré • Nova Odessa • Região</text>
+    <text x="143" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FCA5A5">Sumaré • Nova Odessa</text>
   </g>
 
   <!-- Carro Moderno SUV/Sedan Estilizado -->
